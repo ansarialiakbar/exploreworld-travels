@@ -19,7 +19,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col bg-canvas text-ink">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-canvas text-ink"
+      >
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
