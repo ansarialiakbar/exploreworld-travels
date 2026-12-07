@@ -1,9 +1,13 @@
 import { HeroSection } from "@/components/sections/hero-section";
+import { DestinationsSection } from "@/components/sections/destinations-section";
+import { PackagesSection } from "@/components/sections/packages-section";
 
 export default function Home() {
   return (
     <>
       <HeroSection />
+      <DestinationsSection />
+      <PackagesSection />
     </>
   );
 }
