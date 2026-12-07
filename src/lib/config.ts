@@ -18,7 +18,7 @@ export const SITE_CONFIG = {
    * Example for India (+91 98765 43210): "919876543210"
    * Placeholder number — replace with your real business WhatsApp number.
    */
-  whatsappNumber: "919876543210",
+  whatsappNumber: "917760793099",
   demoContact: {
     phoneDisplay: "+91 98765 43210 (Demo)",
     email: "hello@exploreworld-demo.example",
